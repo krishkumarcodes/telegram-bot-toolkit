@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest an enhancement or new command for tgkit
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature description
+      description: Describe the feature and how it helps Telegram bot workflows.
+    validations:
+      required: true
+  - type: textarea
+    id: usage
+    attributes:
+      label: Example command or API
+      placeholder: npm run ...

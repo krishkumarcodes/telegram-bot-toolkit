@@ -1,0 +1,66 @@
+{
+  "name": "tgkit",
+  "version": "1.0.0",
+  "description": "A lightweight TypeScript CLI and toolkit to configure, validate, and test Telegram bots in minutes.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": {
+    "tgkit": "dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc",
+    "lint": "node ./node_modules/eslint/bin/eslint.js src scripts examples tests && node ./node_modules/typescript/bin/tsc --noEmit",
+    "test": "node ./node_modules/typescript/bin/tsc && node --test dist/tests/*.test.js",
+    "setup": "node ./node_modules/typescript/bin/tsc && node dist/scripts/wizard.js",
+    "validate": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js validate",
+    "check": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js check",
+    "webhook:set": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js webhook set",
+    "webhook:info": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js webhook info",
+    "webhook:delete": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js webhook delete",
+    "polling:on": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js polling on",
+    "polling:off": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js polling off",
+    "commands:set": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js commands set",
+    "commands:list": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js commands list",
+    "commands:delete": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js commands delete",
+    "profile:get": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js profile get",
+    "profile:set": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js profile set",
+    "test-message": "node ./node_modules/typescript/bin/tsc && node dist/src/cli.js test-message",
+    "example:echo": "node ./node_modules/typescript/bin/tsc && node dist/examples/echo-bot.js",
+    "example:webhook": "node ./node_modules/typescript/bin/tsc && node dist/examples/webhook-server.js"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-bot",
+    "bot-api",
+    "webhook",
+    "nodejs",
+    "typescript",
+    "open-source",
+    "toolkit"
+  ],
+  "author": "krishkumarcodes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krishkumarcodes/tgkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/krishkumarcodes/tgkit/issues"
+  },
+  "homepage": "https://github.com/krishkumarcodes/tgkit#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "eslint": "^9.22.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1"
+  }
+}

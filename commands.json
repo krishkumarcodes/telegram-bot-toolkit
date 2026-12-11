@@ -1,0 +1,14 @@
+[
+  {
+    "command": "start",
+    "description": "Start the bot and see a welcome message"
+  },
+  {
+    "command": "help",
+    "description": "Show available commands and usage tips"
+  },
+  {
+    "command": "status",
+    "description": "Check bot status and latency"
+  }
+]
